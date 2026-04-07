@@ -1,0 +1,19 @@
+[project]
+name = "signlanguagedetection"
+version = "0.1.0"
+description = "POC for real-time sign language detection using MediaPipe and LSTM"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.hatch.envs.default]
+skip-install = true
+dependencies = [
+  "numpy",
+  "opencv-python",
+  "mediapipe",
+  "tensorflow",
+  "scikit-learn",
+  "h5py",
+  "streamlit",
+  "tensorboard",
+]
